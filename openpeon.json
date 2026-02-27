@@ -1,0 +1,84 @@
+{
+  "cesp_version": "1.0",
+  "name": "professor-layton",
+  "display_name": "Professor Layton",
+  "version": "1.0.0",
+  "description": "Every puzzle has an answer! SFX and voice lines from the Professor Layton series by Level-5.",
+  "author": {
+    "name": "Skyforce77",
+    "github": "skyforce77"
+  },
+  "license": "CC-BY-NC-4.0",
+  "language": "en",
+  "icon": "icon.png",
+  "tags": [
+    "puzzle",
+    "gentleman",
+    "nintendo",
+    "level5",
+    "game",
+    "mystery"
+  ],
+  "categories": {
+    "session.start": {
+      "sounds": [
+        {
+          "file": "sounds/puzzle_encountered.mp3",
+          "label": "A puzzle! (jingle)"
+        }
+      ]
+    },
+    "task.acknowledge": {
+      "icon": "icon-thinking.png",
+      "sounds": [
+        {
+          "file": "sounds/hint_coin.mp3",
+          "label": "Hint coin collected"
+        },
+        {
+          "file": "sounds/puzzle_solved.mp3",
+          "label": "Critical thinking is the key"
+        }
+      ]
+    },
+    "task.complete": {
+      "icon": "icon-eureka.png",
+      "sounds": [
+        {
+          "file": "sounds/puzzle_solved.mp3",
+          "label": "Puzzle solved! (jingle)"
+        },
+        {
+          "file": "sounds/correct.mp3",
+          "label": "That's right!"
+        }
+      ]
+    },
+    "task.error": {
+      "icon": "icon-fail.png",
+      "sounds": [
+        {
+          "file": "sounds/wrong_answer.mp3",
+          "label": "Wrong answer (buzzer)"
+        }
+      ]
+    },
+    "input.required": {
+      "sounds": [
+        {
+          "file": "sounds/hint_coin.mp3",
+          "label": "Hold on a moment"
+        }
+      ]
+    },
+    "resource.limit": {
+      "sounds": [
+        {
+          "file": "sounds/no_hint_coins.mp3",
+          "label": "No hint coins left"
+        }
+      ],
+      "icon": "icon-fail.png"
+    }
+  }
+}
